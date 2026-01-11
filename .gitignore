@@ -1,0 +1,10 @@
+/rom
+/headers
+/source
+/libs
+*.bat
+*.txt
+*.un~
+*.exe
+*.dll
+*.pas~
